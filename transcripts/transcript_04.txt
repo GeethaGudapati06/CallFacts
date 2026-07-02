@@ -1,0 +1,7 @@
+REP: Good afternoon, parts counter.
+CUSTOMER: Hi, I need a contactor for a Lennox unit, but I can't read the model plate, it's all rusted.
+REP: No problem, can you tell me the tonnage and whether it's single or three phase?
+CUSTOMER: 3 ton, single phase, residential.
+REP: For that you'd typically be looking at a 2 pole, 30 amp contactor, 24 volt coil. We've got the Packard C230B in stock, that covers most residential 3 ton single phase applications.
+CUSTOMER: Any reason that wouldn't work?
+REP: Only if it's an unusual coil voltage, but 24 volt is standard for residential, so you should be fine.

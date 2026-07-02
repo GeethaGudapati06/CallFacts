@@ -1,0 +1,5 @@
+REP: Hey, parts counter, this is Lisa.
+CUSTOMER: Hi Lisa, this is kind of an odd one. I've got a customer who insists on a specific brand of duct tape for sealing, foil backed, but I don't remember what we carry.
+REP: We carry Nashua 324A foil tape, that's the standard professional grade foil duct sealing tape, UL listed for HVAC duct sealing.
+CUSTOMER: Perfect, that should make them happy, didn't realize there was a UL listing thing for tape.
+REP: Yeah for code compliance on duct sealing you actually want a UL 181 listed tape, the Nashua one qualifies, a lot of the cheap stuff from the hardware store doesn't.

@@ -1,0 +1,6 @@
+CUSTOMER: Hey, this might be a weird question, but is a Honeywell T6 thermostat compatible with a Trane heat pump system? I think it's a XR series.
+REP: It can be, but heat pumps need a thermostat that supports auxiliary and emergency heat staging, the regular T6 doesn't always handle that well depending on the wiring.
+CUSTOMER: What would you recommend instead?
+REP: The Honeywell T6 Pro with the heat pump kit, model THX321. That one's built specifically to handle heat pump staging, including aux heat lockout based on outdoor temp.
+CUSTOMER: Good, I'll grab that one then, didn't realize the regular one wouldn't cut it.
+REP: Yeah it's a common mixup, the base T6 works fine for straight gas furnaces but heat pumps are a different animal.

@@ -1,0 +1,6 @@
+REP: Parts department, this is Dana.
+CUSTOMER: Hi Dana, I'm trying to figure out what capacitor I need for a Carrier condenser unit, model 38TRA-A. The old one's a dual run cap but the label's worn off.
+REP: Let me pull that up... for the 38TRA-A you're looking at a 45/5 MFD, 440 volt dual run capacitor.
+CUSTOMER: Do you have anything from a different brand, the OEM one's backordered?
+REP: We've got the Titan Pro TRCFD455 in stock. Same 45/5 440V rating, it's compatible with that unit, just make sure the mounting bracket clears, the Titan one's slightly shorter.
+CUSTOMER: Should be fine, I'll grab two of those.

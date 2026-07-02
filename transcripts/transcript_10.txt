@@ -1,0 +1,5 @@
+REP: Counter, how can I help?
+CUSTOMER: I need copper fittings for a repipe job, half inch, but I also need to know if I can mix copper and PEX on the same run.
+REP: You can transition between copper and PEX, you just need a proper transition fitting, a SharkBite or similar push-fit connector rated for both materials. Direct sweating PEX to copper obviously doesn't work, you need the transition piece.
+CUSTOMER: Got it, how many transition fittings would I typically need for a whole house repipe?
+REP: Depends on the layout, but usually one at each manifold connection point if you're going PEX from a copper main.

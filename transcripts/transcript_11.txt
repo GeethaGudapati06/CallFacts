@@ -1,0 +1,4 @@
+CUSTOMER: Hey, I've got an old American Standard toilet, customer wants the fill valve replaced but says it's a weird shape.
+REP: A lot of older American Standard units used a tank-specific design. The universal Fluidmaster 400A fill valve works on almost all of them now though, it's adjustable height so it handles the older tank geometries fine.
+CUSTOMER: So I don't need anything special, just the standard Fluidmaster?
+REP: Correct, the 400A is basically the industry standard now for exactly this reason, fits like 95% of tanks out there.

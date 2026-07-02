@@ -1,0 +1,4 @@
+CUSTOMER: I need a blower motor for a Rheem furnace, but the one I pulled out has a part number that's not coming up in your system, it says RFM-1075.
+REP: That number might be an older internal Rheem number, let me check cross references... yeah, that cross references to the standard 1/2 horsepower, 4 speed blower motor, Genteq part 5KCP39PGS070S.
+CUSTOMER: Is that a direct replacement or am I going to be modifying the mounting?
+REP: Direct replacement, same shaft size, same mounting holes. We see that cross-reference a lot with older Rheem units.

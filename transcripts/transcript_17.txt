@@ -1,0 +1,4 @@
+CUSTOMER: I'm calling about a transformer for a low voltage HVAC control circuit, 24 volt, 40 VA, can't remember the brand we usually use.
+REP: We typically stock the Honeywell AT72D, 24V 40VA, that's a standard control transformer used across most residential systems.
+CUSTOMER: Is there a step up version if I need more VA for a system with a lot of accessories?
+REP: Yeah if you need more capacity, the 75 VA version, same Honeywell AT series, just a different VA rating, mounts the same way.

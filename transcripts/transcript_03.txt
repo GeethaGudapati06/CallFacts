@@ -1,0 +1,6 @@
+CUSTOMER: Hey, calling about a backordered item, the 3/4 inch brass gate valve, item number BV-34-LF.
+REP: Yeah that one's been tough to get, manufacturer's behind on brass right now. What's it for, can I find you something that'll work in the meantime?
+CUSTOMER: It's for a commercial water heater install, just need shutoff valves basically.
+REP: For that application a ball valve would actually work better than a gate valve anyway, better shutoff, less prone to leaking over time. We've got the Apollo 3/4 inch lead-free ball valve in stock, that'd be a fine substitute here.
+CUSTOMER: Yeah let's do that, never been a fan of gate valves for shutoffs anyway.
+REP: Smart move honestly, a lot of guys are moving away from gate valves entirely for that reason.

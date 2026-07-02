@@ -1,0 +1,5 @@
+REP: Counter, this is Mark again.
+CUSTOMER: Hey Mark, quick one. I need a drain pan for a condensate line under an air handler, but I can't recall if there's a standard size or if it's unit specific.
+REP: It varies a lot by air handler footprint, but the universal adjustable plastic drain pans, like the RectorSeal Slimduct pan, cover most residential air handler sizes since they're trimmable.
+CUSTOMER: Good, I'll grab one of those, easier than tracking down the exact OEM size.
+REP: Yeah most guys just go with the universal trimmable one now for exactly that reason, saves a special order.

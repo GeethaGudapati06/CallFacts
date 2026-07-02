@@ -1,0 +1,5 @@
+CUSTOMER: I need an exhaust fan motor for a bathroom fan, Broan brand, but the model number is too faded to read.
+REP: Can you give me the housing dimensions or the CFM rating if you know it?
+CUSTOMER: It's a small bathroom, probably 70 CFM range.
+REP: For most Broan 70 CFM fans from the last decade, the replacement motor kit is the Broan 97017316, that covers a wide range of their 70 CFM housings.
+CUSTOMER: Worth a shot, I'll grab it.

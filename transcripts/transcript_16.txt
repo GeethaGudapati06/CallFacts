@@ -1,0 +1,6 @@
+REP: Good afternoon.
+CUSTOMER: Hey, I'm trying to match a thermostatic mixing valve, 3/4 inch, for a commercial application, but the brand the spec calls for is on backorder for weeks.
+REP: What brand was specified?
+CUSTOMER: Powers Process Controls, but I can't wait that long.
+REP: For commercial 3/4 inch thermostatic mixing valves, the Watts USG-B is functionally equivalent and meets ASSE 1017, which is usually the relevant code spec for commercial mixing valves. Should satisfy the same requirement.
+CUSTOMER: I'll need to double check with the engineer on the spec, but that's helpful, thank you.

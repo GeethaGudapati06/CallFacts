@@ -1,0 +1,6 @@
+REP: Good morning, this is the counter.
+CUSTOMER: Morning. I'm trying to find an alternative to the Square D QO breaker, the 20 amp single pole. Customer doesn't want to pay Square D prices.
+REP: For that panel type, the Square D Homeline breaker is also compatible if it's a Homeline-compatible panel, that runs cheaper than QO. But if it's strictly a QO panel, you really shouldn't substitute, the breaker types aren't interchangeable on that line, it's a safety and UL listing issue.
+CUSTOMER: It's an older QO panel, original install.
+REP: Then stick with QO, don't try to save money there, it's not worth the liability.
+CUSTOMER: Yeah, fair enough, I'll just take the QO.

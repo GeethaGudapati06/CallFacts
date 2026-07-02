@@ -1,0 +1,7 @@
+REP: Thanks for calling in, this is Mark over at the parts counter, what can I help you with?
+CUSTOMER: Hey Mark, I've got a Taco 007 circulator pump that's seized up on me. Customer's been without heat since last night.
+REP: Yeah the 007 is a workhorse but they do seize after a few years if the system wasn't flushed. You want an exact replacement or are you open to something else?
+CUSTOMER: Open to whatever's in stock honestly, I need this done today.
+REP: We've got the Grundfos UPS15-58FC in stock, that's a direct drop-in for the 007, same flange pattern, same flow curve basically. A lot of guys actually prefer it because the wiring box is easier to access.
+CUSTOMER: Perfect, I'll take it. Does it need anything special for the wiring?
+REP: Nope, same three wires, same setup. You're good to go.

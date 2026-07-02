@@ -1,0 +1,4 @@
+CUSTOMER: I'm working on an electrical job, need to know if a GFCI outlet can be used to protect a regular outlet downstream on the same circuit.
+REP: Yeah, that's actually a standard application, a single GFCI outlet wired correctly can protect any standard outlets downstream of it on the same branch circuit, you don't need a GFCI at every outlet.
+CUSTOMER: Does the brand matter, can I mix brands between the GFCI and the standard outlets?
+REP: No issue mixing brands there, the GFCI protection works at the circuit level regardless of the brand of the downstream outlets.

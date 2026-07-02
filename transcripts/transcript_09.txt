@@ -1,0 +1,5 @@
+CUSTOMER: I'm calling about a water heater element, customer's got a Rheem 40 gallon electric, element burned out.
+REP: Standard replacement for that would be the 4500 watt, 240 volt screw-in element, Rheem part SP20176B.
+CUSTOMER: Do you have a generic version, trying to keep the cost down for the customer.
+REP: We've got the Camco 4500W 240V screw-in element, that's a standard compatible replacement, same wattage and thread, works fine in Rheem tanks.
+CUSTOMER: Perfect, I'll grab two in case I need a spare.

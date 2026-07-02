@@ -1,0 +1,5 @@
+REP: Parts department.
+CUSTOMER: I need an igniter for a Goodman furnace, hot surface type, but I'm not finding the exact part number, it's worn off the old one.
+REP: Most Goodman residential units from the last 15 years or so use the same Norton 271 hot surface igniter, universal fit across most of their furnace line. Want me to pull that?
+CUSTOMER: Yeah let's try that, if it doesn't fit I'll bring it back.
+REP: Should be fine, we sell a ton of those as universal replacements for Goodman.

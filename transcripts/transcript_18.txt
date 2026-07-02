@@ -1,0 +1,6 @@
+REP: Parts counter, what do you need today?
+CUSTOMER: I've got two different jobs. First one, I need a flapper for a Kohler toilet, tank model is older, maybe 90s.
+REP: For older Kohler tanks the Korky 2017BP universal flapper usually fits, it's adjustable for different older tank geometries.
+CUSTOMER: Good, second thing, I need a wax ring for the same install.
+REP: Standard wax ring with the flange should work, unless the floor flange is recessed, in which case you'd want the extra-thick wax ring instead.
+CUSTOMER: It's a fairly standard floor, I'll just take the regular one.

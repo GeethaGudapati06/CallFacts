@@ -1,0 +1,5 @@
+CUSTOMER: Calling about a pressure relief valve for a boiler, 30 PSI rating, the old one's corroded.
+REP: For that you want the Watts 174A, 30 PSI rated relief valve, that's the standard for residential boiler applications at that pressure.
+CUSTOMER: Anything else compatible if you're out of that one?
+REP: We're in stock on the Watts right now, but if we weren't, the Cash Acme PR30 is also a 30 PSI rated equivalent, same function, different brand.
+CUSTOMER: Good to know for next time. I'll take the Watts today.
